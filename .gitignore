@@ -1,0 +1,8 @@
+.DS_Store
+.shopify/
+node_modules/
+.dev.vars
+.wrangler/
+tmp/
+work/
+outputs/

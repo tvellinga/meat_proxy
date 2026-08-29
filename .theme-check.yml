@@ -1,0 +1,9 @@
+MatchingTranslations:
+  enabled: false
+TemplateLength:
+  enabled: false
+ignore:
+  - 'tmp/**'
+  - 'work/**'
+  - 'outputs/**'
+  - 'services/**'

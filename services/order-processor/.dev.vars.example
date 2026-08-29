@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local development. Never commit .dev.vars.
+OPENAI_API_KEY=replace_me
+SHOPIFY_CLIENT_ID=replace_me
+SHOPIFY_CLIENT_SECRET=replace_me
+SHOPIFY_STORE_DOMAIN=your-store.myshopify.com
